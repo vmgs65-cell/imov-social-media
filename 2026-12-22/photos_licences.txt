@@ -1,0 +1,9 @@
+i1.jpg | File:Porto (24583547440).jpg | Sergei Gussev | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Porto_(24583547440).jpg
+i2.jpg | File:Porto Facades Miragaia.JPG | TeWeBs | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Porto_Facades_Miragaia.JPG
+i3.jpg | File:Aerial View of Porto's Ribeira District and Douro Riverfront (55246984504).jpg | Michael Gaylard from Horsham, UK | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Aerial_View_of_Porto%27s_Ribeira_District_and_Douro_Riverfront_(55246984504).jpg
+i4.jpg | File:Porto Facades.JPG | TeWeBs | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Porto_Facades.JPG
+v1.jpg | File:Rua da Violinha 28 in Braga (1).jpg | Tournasol7 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rua_da_Violinha_28_in_Braga_(1).jpg
+v2.jpg | File:Rua Dom Goncalo Pereira 35 in Braga (2).jpg | Tournasol7 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rua_Dom_Goncalo_Pereira_35_in_Braga_(2).jpg
+v3.jpg | File:Braga - Portugal (4710220720).jpg | Vitor Oliveira from Torres Vedras, PORTUGAL | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Braga_-_Portugal_(4710220720).jpg
+v4.jpg | File:Rua Dom Gonçalo Pereira 21 in Braga.jpg | Krzysztof Golik | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rua_Dom_Gon%C3%A7alo_Pereira_21_in_Braga.jpg
+c1.jpg | File:A Bird's-Eye View of Porto's Ribeira District with its Iconic Red-Tiled Roofs and Extensive Stairways (55246883373).jpg | Michael Gaylard from Horsham, UK | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_Bird%27s-Eye_View_of_Porto%27s_Ribeira_District_with_its_Iconic_Red-Tiled_Roofs_and_Extensive_Stairways_(55246883373).jpg
